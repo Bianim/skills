@@ -1,6 +1,6 @@
 {
   "name": "bianim-skills",
-  "version": "0.1.0",
+  "version": "0.2.3",
   "description": "Bianim agent skills and DeepSeek Harness bundle",
   "publishConfig": {
     "access": "public"
@@ -36,7 +36,6 @@
     "release": "changeset publish"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^0.7.0",
     "@changesets/cli": "^2.30.0"
   },
   "packageManager": "npm@10.9.4",

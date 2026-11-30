@@ -29,11 +29,10 @@
   "license": "MIT",
   "scripts": {
     "changeset": "changeset",
-    "version": "changeset version && node scripts/sync-plugin-version.mjs",
+    "version": "node scripts/version-release.mjs",
     "check-plugin-version": "node scripts/sync-plugin-version.mjs --check",
     "test": "npm run check-plugin-version && node --test scripts/tests/dsh.test.mjs",
-    "prepack": "npm test",
-    "release": "changeset publish"
+    "prepack": "npm test"
   },
   "devDependencies": {
     "@changesets/cli": "^2.30.0"

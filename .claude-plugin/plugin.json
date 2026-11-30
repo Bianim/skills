@@ -17,6 +17,7 @@
     "productivity"
   ],
   "skills": [
-    "./skills/engineering/c-code-standards"
+    "./skills/engineering/c-code-standards",
+    "./skills/productivity/study"
   ]
 }

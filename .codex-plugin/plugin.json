@@ -15,12 +15,13 @@
     "productivity"
   ],
   "skills": [
-    "./skills/engineering/c-code-standards"
+    "./skills/engineering/c-code-standards",
+    "./skills/productivity/study"
   ],
   "interface": {
     "displayName": "Bianim Skills",
     "shortDescription": "Agent skills for engineering and productivity.",
-    "longDescription": "A curated set of agent skills for engineering and productivity. Install the plugin to load the C coding standards skill, including session, prompt, and subagent hooks where the host supports them.",
+    "longDescription": "A curated set of agent skills for engineering and productivity. Install the plugin to load the C coding standards and study skills. Session, prompt, and subagent hooks are available where the host supports them.",
     "developerName": "Bianim",
     "category": "Productivity",
     "capabilities": [

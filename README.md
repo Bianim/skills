@@ -12,6 +12,7 @@
 ## 模型可调用
 
 - [c-code-standards](./skills/engineering/c-code-standards/SKILL.md)：编写或修改 C 代码时检查编码、排版和中文注释规范。
+- [study](./skills/productivity/study/SKILL.md)：检索权威来源，回答学习问题、核验知识点并润色笔记。
 
 ## 安装
 

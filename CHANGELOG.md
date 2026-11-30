@@ -1,5 +1,11 @@
 # bianim-skills
 
+## 0.3.1
+
+### Patch Changes
+
+- 3fd06c4: 自动生成版本提交并按标签发布
+
 ## 0.3.0
 
 ### Minor Changes

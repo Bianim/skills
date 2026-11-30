@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bianim 技能库",
+    "description": "为会话提供工程和效率技能。安装后开启新会话，在输入框中用 / 搜索 study 或 c-code-standards，也可以直接描述任务让模型选用。本插件仅提供技能，不运行 Claude Code 或 Codex 钩子。"
+  }
+}

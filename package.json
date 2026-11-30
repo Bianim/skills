@@ -1,8 +1,27 @@
 {
   "name": "bianim-skills",
   "version": "0.1.0",
-  "private": true,
-  "description": "Bianim agent skills repository",
+  "description": "Bianim agent skills and DeepSeek Harness bundle",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./.dsh-plugin/index.mjs",
+    "./locale/*.json": "./.dsh-plugin/locale/*.json",
+    "./icon": "./assets/icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./.dsh-plugin/cordis.patch.yml"
+    }
+  },
+  "files": [
+    ".dsh-plugin/",
+    "assets/icon.svg",
+    ".codex-plugin/plugin.json",
+    "skills/"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/Bianim/skills"
@@ -11,11 +30,17 @@
   "scripts": {
     "changeset": "changeset",
     "version": "changeset version && node scripts/sync-plugin-version.mjs",
-    "check-plugin-version": "node scripts/sync-plugin-version.mjs --check"
+    "check-plugin-version": "node scripts/sync-plugin-version.mjs --check",
+    "test": "npm run check-plugin-version && node --test scripts/tests/dsh.test.mjs",
+    "prepack": "npm test",
+    "release": "changeset publish"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^0.7.0",
     "@changesets/cli": "^2.30.0"
   },
-  "packageManager": "npm@10.9.4"
+  "packageManager": "npm@10.9.4",
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
 }

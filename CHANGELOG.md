@@ -1,5 +1,11 @@
 # bianim-skills
 
+## 0.3.2
+
+### Patch Changes
+
+- 2ca8e83: 依据 Matt 的 research 技能优化 study 并精简 study
+
 ## 0.3.1
 
 ### Patch Changes

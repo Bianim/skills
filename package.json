@@ -1,6 +1,6 @@
 {
   "name": "bianim-skills",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Bianim agent skills and DeepSeek Harness bundle",
   "publishConfig": {
     "access": "public"

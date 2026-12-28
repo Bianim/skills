@@ -1,0 +1,5 @@
+interface:
+  display_name: "理解练习出题"
+  short_description: "拆分润色知识点，每点独立标题，按固定配比生成带标记的练习题"
+policy:
+  allow_implicit_invocation: false

@@ -9,6 +9,10 @@
 - [工程技能](./skills/engineering/README.md)
 - [效率技能](./skills/productivity/README.md)
 
+## 仅用户可调用
+
+- [generate-quiz](./skills/productivity/generate-quiz/SKILL.md)：根据个人记忆理解练习材料并生成练习题。
+
 ## 模型可调用
 
 - [c-code-standards](./skills/engineering/c-code-standards/SKILL.md)：编写或修改 C 代码时检查编码、排版和中文注释规范。

@@ -18,6 +18,7 @@
   ],
   "skills": [
     "./skills/engineering/c-code-standards",
-    "./skills/productivity/study"
+    "./skills/productivity/study",
+    "./skills/productivity/generate-quiz"
   ]
 }

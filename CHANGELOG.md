@@ -1,5 +1,11 @@
 # bianim-skills
 
+## 0.4.0
+
+### Minor Changes
+
+- 80718fa: 新增 generate-quiz 技能：根据个人记忆理解练习材料，拆分润色后逐要点按固定配比生成带标记的练习题；只能由用户显式调用，不检索外部来源。
+
 ## 0.3.2
 
 ### Patch Changes

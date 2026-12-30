@@ -2,7 +2,7 @@
 
 ## User-invoked
 
-- [generate-quiz](./generate-quiz/SKILL.md)：根据个人记忆理解练习材料并生成练习题。
+- [generate-quiz](./generate-quiz/SKILL.md)：把个人记忆材料整理为墨墨记忆卡 GV3 对话制卡（手工复制卡片正文，不走 API）。
 
 ## Model-invoked
 

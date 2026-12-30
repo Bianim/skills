@@ -1,5 +1,6 @@
 # 项目私有目录
 node_modules
+.local-dist/
 .claude
 .codex
 .vscode

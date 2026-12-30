@@ -31,7 +31,8 @@
     "changeset": "changeset",
     "version": "node scripts/version-release.mjs",
     "check-plugin-version": "node scripts/sync-plugin-version.mjs --check",
-    "test": "npm run check-plugin-version && node --test scripts/tests/dsh.test.mjs",
+    "test": "npm run check-plugin-version && node --test scripts/tests/dsh.test.mjs scripts/tests/pack-local.test.mjs",
+    "pack:local": "node scripts/pack-local.mjs",
     "prepack": "npm test"
   },
   "devDependencies": {

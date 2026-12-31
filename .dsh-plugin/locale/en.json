@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Bianim skills",
-    "description": "Adds engineering and productivity skills to sessions. In a new session, type / to find study or c-code-standards, or describe a task and let the model select the skill. This bundle does not run Claude Code or Codex hooks."
+    "description": "Adds engineering and productivity skills to sessions. In a new session, type / to find study or c-code-standards, or describe a task and let the model select the skill. C code tasks automatically receive the C coding standards. This bundle does not run Claude Code or Codex Python hooks."
   }
 }

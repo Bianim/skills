@@ -34,7 +34,7 @@ codex plugin marketplace add Bianim/skills
 codex plugin add bianim-skills@bianim
 ```
 
-DeepSeek Harness：在侧栏的「插件」中选择「添加插件」，从 npm 安装 `bianim-skills`。首次发布前，可先在项目根目录执行 `npm ci`，再从同一个入口选择该目录安装。启用后开启新会话，在输入框输入 `/` 搜索技能，或直接输入 `/study`、`/c-code-standards`。也可以描述任务让模型选用。此插件不运行 Claude Code 或 Codex 的钩子。
+DeepSeek Harness：在侧栏的「插件」中选择「添加插件」，从 npm 安装 `bianim-skills`。首次发布前，可先在项目根目录执行 `npm ci`，再从同一个入口选择该目录安装。启用后开启新会话，在输入框输入 `/` 搜索技能，或直接输入 `/study`、`/c-code-standards`。也可以描述任务让模型选用。涉及 C 代码的任务会自动注入 C 代码规范，无需点名技能；非 C 任务不注入。此插件不运行 Claude Code 或 Codex 的 Python 钩子，改用 DeepSeek Harness 原生的步骤注入。
 
 其他支持 Agent Skills 的平台可使用以下命令安装本仓库的技能：
 
